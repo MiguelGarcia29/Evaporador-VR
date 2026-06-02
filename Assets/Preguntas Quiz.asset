@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acbe5a0bd35d6514f9fb6e90eafb32a4, type: 3}
+  m_Name: Preguntas Quiz
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionData
+  set: Normal
+  questions:
+  - questionText: "\xBFCu\xE1l es la funci\xF3n principal del generador de vapor
+      en el sistema?"
+    replies:
+    - "Enfriar el condensado para que vuelva a ser agua l\xEDquida."
+    - "Proporcionar la energ\xEDa t\xE9rmica necesaria para la evaporaci\xF3n."
+    - "Bombear la soluci\xF3n concentrada hacia el dep\xF3sito final."
+    - "Generar el vac\xEDo necesario para bajar el punto de ebullici\xF3n."
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 contiene el tanque de alimentaci\xF3n al inicio del
+      proceso?"
+    replies:
+    - El disolvente puro ya recuperado.
+    - "Vapor de agua a alta presi\xF3n."
+    - "La soluci\xF3n diluida que se desea concentrar."
+    - "El residuo s\xF3lido seco del proceso."
+    correctReplyIndex: 2
+  - questionText: "\xBFQu\xE9 fluido circula desde el generador hacia la unidad evaporadora
+      para transmitir calor?"
+    replies:
+    - Agua de red a temperatura ambiente.
+    - Vapor de agua saturado.
+    - La mezcla de soluto y disolvente.
+    - Aire comprimido para crear turbulencia.
+    correctReplyIndex: 1
+  - questionText: "\xBFDe qu\xE9 manera se desplaza el l\xEDquido desde este tanque
+      hacia la columna de evaporaci\xF3n?"
+    replies:
+    - "Por gravedad, ya que el tanque est\xE1 en el punto m\xE1s alto del equipo."
+    - "Mediante una bomba de impulsi\xF3n que lo empuja hacia arriba."
+    - "Por succi\xF3n directa de la bomba de vac\xEDo sin necesidad de bombas de
+      l\xEDquido."
+    - "Empujado por la propia presi\xF3n del vapor de calefacci\xF3n."
+    correctReplyIndex: 1
+  - questionText: "En el evaporador de pel\xEDcula ascendente del video, \xBFqu\xE9
+      ocurre en el interior de los tubos?"
+    replies:
+    - "El l\xEDquido se enfr\xEDa hasta cristalizar."
+    - "El l\xEDquido sube formando una fina pel\xEDcula y comienza a hervir."
+    - El vapor se condensa para calentar la carcasa exterior.
+    - "Se filtran las impurezas s\xF3lidas de la mezcla."
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 sucede con el vapor de servicio despu\xE9s de ceder
+      su calor? "
+    replies:
+    - "Se mezcla con la alimentaci\xF3n."
+    - Se pierde por la parte superior.
+    - "Se condensa y se extrae como agua l\xEDquida."
+    - Se convierte en gas inerte.
+    correctReplyIndex: 2
+  - questionText: "\xBFCu\xE1l es la funci\xF3n principal del separador o cicl\xF3n?"
+    replies:
+    - "Mezclar vapor y l\xEDquido."
+    - "Separar el vapor del l\xEDquido concentrado."
+    - "Condensar el vapor instant\xE1neamente."
+    - Regular la entrada de aire.
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 camino sigue el l\xEDquido concentrado despu\xE9s del
+      separador? "
+    replies:
+    - "Cae por gravedad hacia el dep\xF3sito final."
+    - Sube hacia el condensador.
+    - Regresa a la caldera.
+    - "Se expulsa al desag\xFCe."
+    correctReplyIndex: 0
+  - questionText: "\xBFQu\xE9 transformaci\xF3n sufre el disolvente en el condensador?"
+    replies:
+    - "Pasa de l\xEDquido a s\xF3lido."
+    - "Se descompone qu\xEDmicamente."
+    - "Aumenta su presi\xF3n."
+    - "Pasa de estado gaseoso a l\xEDquido."
+    correctReplyIndex: 3
+  - questionText: "\xBFQu\xE9 permite al condensador enfriar los vapores del disolvente? "
+    replies:
+    - "Una resistencia el\xE9ctrica interna."
+    - "El vac\xEDo generado por la bomba. "
+    - "La circulaci\xF3n de agua de refrigeraci\xF3n."
+    - El contacto directo con el vapor.
+    correctReplyIndex: 2
+  - questionText: "Antes de introducir la alimentaci\xF3n, \xBFqu\xE9 condici\xF3n
+      debe establecerse en el sistema?"
+    replies:
+    - Calentar el vidrio externamente.
+    - "Alcanzar el grado de vac\xEDo adecuado."
+    - "Hervir el agua de refrigeraci\xF3n."
+    - Llenar el separador con agua.
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 sucede al abrir la v\xE1lvula de alimentaci\xF3n una
+      vez alcanzado el vac\xEDo? "
+    replies:
+    - "La soluci\xF3n es succionada hacia el tubo de evaporaci\xF3n."
+    - "La bomba de vac\xEDo se detiene."
+    - "El l\xEDquido cae al dep\xF3sito de concentrado."
+    - El vapor sale por el condensador.
+    correctReplyIndex: 0
+  - questionText: "\xBFC\xF3mo se describe el movimiento del l\xEDquido dentro del
+      tubo tras el calentamiento?"
+    replies:
+    - "Permanece est\xE1tico."
+    - Baja lentamente formando gotas.
+    - "Asciende formando una pel\xEDcula debido a la ebullici\xF3n."
+    - Se convierte en cristales.
+    correctReplyIndex: 2
+  - questionText: "\xBFQu\xE9 empuja al l\xEDquido a subir por las paredes del tubo? "
+    replies:
+    - "Un pist\xF3n inferior."
+    - "El vapor generado por la propia ebullici\xF3n."
+    - Un ventilador superior.
+    - "La presi\xF3n del agua de refrigeraci\xF3n."
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 ocurre con la mezcla de vapor y l\xEDquido al entrar
+      tangencialmente al cicl\xF3n? "
+    replies:
+    - "Se congela instant\xE1neamente."
+    - Cambia de color.
+    - Pasa por un filtro.
+    - "Se separa por fuerza centr\xEDfuga."
+    correctReplyIndex: 3
+  - questionText: "\xBFHacia d\xF3nde se dirige el vapor del disolvente tras salir
+      del separador? "
+    replies:
+    - "Al tanque de alimentaci\xF3n."
+    - "A la atm\xF3sfera"
+    - Hacia el condensador.
+    - "Al man\xF3metro."
+    correctReplyIndex: 2
+  - questionText: "\xBFCu\xE1l es el objetivo b\xE1sico de un evaporador? "
+    replies:
+    - Aumentar el volumen del solvente.
+    - "Concentrar una soluci\xF3n con un soluto no vol\xE1til y un solvente vol\xE1til."
+    - "Eliminar el soluto mediante filtraci\xF3n."
+    - Recuperar el vapor como producto principal.
+    correctReplyIndex: 1
+  - questionText: "\xBFQu\xE9 ocurre cuando aumenta la concentraci\xF3n del soluto? "
+    replies:
+    - La densidad disminuye.
+    - "La temperatura de ebullici\xF3n disminuye."
+    - La densidad y viscosidad aumentan.
+    - Las propiedades se igualan a las del agua.
+    correctReplyIndex: 2
+  - questionText: "\xBFCu\xE1les son los dos par\xE1metros principales de funcionamiento
+      de un evaporador? "
+    replies:
+    - "Presi\xF3n interna y conductividad."
+    - Temperatura y densidad.
+    - "Capacidad y econom\xEDa."
+    - "Circulaci\xF3n y viscosidad."
+    correctReplyIndex: 2
+  - questionText: "\xBFQu\xE9 efecto tiene reducir la temperatura de ebullici\xF3n
+      del l\xEDquido? "
+    replies:
+    - Disminuye la diferencia de temperatura.
+    - Aumenta la fuerza impulsora de transferencia de calor.
+    - No afecta la velocidad del proceso.
+    - Reduce la transferencia de calor.
+    correctReplyIndex: 1

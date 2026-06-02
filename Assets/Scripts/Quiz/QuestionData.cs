@@ -1,0 +1,18 @@
+using UnityEngine;
+using System.Collections;
+using System.Collections.Generic;
+
+[System.Serializable]
+public class Question{
+    public string questionText;
+    public string[] replies;
+    public int correctReplyIndex;
+    // public Sprite questionImage;
+}
+
+[CreateAssetMenu(fileName = "New Set", menuName = "Quiz/Question Data")]
+public class QuestionData : ScriptableObject
+{
+    public string set;
+    public Question[] questions;
+}
