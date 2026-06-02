@@ -1,6 +1,3 @@
-Aquí tienes una propuesta estructurada, clara y perfectamente diseñada para el archivo `README.md` de tu repositorio de GitHub, basada fielmente en la documentación de tu proyecto.
-
----
 
 # Evaporizador - Simulador Interactivo
 
